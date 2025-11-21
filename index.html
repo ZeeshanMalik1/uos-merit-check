@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UOS Merit Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="calculator-box">
+      <h2>UOS Merit Calculator</h2>
+
+      <label>Matric Number</label>
+      <input
+        type="number"
+        id="matricPr"
+        placeholder="Enter Matric No."
+      />
+
+      <label>Intermediate Number</label>
+      <input
+        type="number"    
+        id="interPr"
+        placeholder="Enter Inter No."
+      />
+      <div class="btn">
+        <button id="calbtn">Calculate</button>
+      </div>
+      <!-- <div class="formula-box">
+      <b>Formula:</b><br>
+      Merit = (Inter × 0.6) + (Matric × 0.4)
+    </div> -->
+      
+    </div>
+    <div class="result-box">
+        <b>RESULT :-</b><br />
+
+        <table>
+          <thead>
+            <tr>
+              <th>Number </th>
+              <th>Percentage </th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td id="resultedNo">--</td>
+              <td id="resultedPr">--</td>
+            </tr>
+          </tbody>
+        </table>
+         <div id="msg"></div>
+      <button class="reload-btn" onclick="window.location.reload();"><i class="fa fa-refresh"></i> </button>
+    </div>
+      </div>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>

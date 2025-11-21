@@ -1,0 +1,200 @@
+/* === GLOBAL RESET === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #4c84ff, #6ed0ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* === CALCULATOR CONTAINER === */
+.calculator-box {
+  width: 350px;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.calculator-box:hover {
+  transform: scale(1.03);
+}
+
+.calculator-box h2 {
+  margin-bottom: 20px;
+  color: #fff;
+  font-size: 24px;
+}
+
+/* === INPUT FIELDS === */
+label {
+  font-size: 14px;
+  color: #fff;
+  display: block;
+  text-align: left;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+/* === BUTTON === */
+.btn {
+  margin-top: 10px;
+}
+
+#calbtn {
+  width: 100%;
+  padding: 12px;
+  background: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#calbtn:hover {
+  background: #e8e8e8;
+  transform: scale(1.03);
+}
+
+/* === RESULT BOX === */
+.result-box {
+  /* Set a fixed size or adjust as needed */
+  width: 400px; /* Adjusted from 50vw for better mobile/desktop handling */
+  height: auto; /* Changed to auto so content dictates height */
+  min-height: 350px; /* Ensure a minimum height */
+  margin-top: 25px;
+  position: absolute;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.28);
+  backdrop-filter: blur(12px);
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  transition: 0.3s ease;
+  text-align: center;
+  display: none;
+  /* Center the result box in the middle of the screen */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.result-box b {
+  font-size: 20px;
+  color: #000000;
+}
+
+.reload-btn {
+  /* Increased width for better clickability on small screens */
+  width: 40%;
+  max-width: 150px;
+  padding: 10px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.btn button:hover,
+.reload-btn:hover {
+  background-color: #0056b3;
+}
+/* === TABLE === */
+table {
+  width: 100%;
+  margin-top: 15px;
+  border-collapse: collapse;
+}
+
+thead th {
+  background: rgba(255, 255, 255, 0.5);
+  padding: 10px;
+  border: 2px solid black;
+  font-size: 14px;
+  border-radius: 5px;
+}
+
+tbody td {
+  padding: 10px;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 5px;
+  border: 1px solid black;
+  font-weight: bold;
+}
+
+/* === MESSAGE / GIF BOX === */
+#msg {
+  margin-top: 15px;
+  padding: 10px;
+  /* Removed font styles, as the GIF is the main content */
+  /* font-size: 20px; */
+  /* font-weight: bold; */
+  /* color: #000000; */
+  animation: fadeIn 0.4s ease-in-out;
+  /* Center the content (GIF) inside the div */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* === GIF IMAGE STYLE === */
+#msg img {
+  /* Ensure the GIF is responsive and well-contained */
+  width: 100%;
+  height: auto;
+  border-radius: 8px; /* Optional: adds a slight curve to the image */
+}
+
+
+/* === ANIMATION === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 500px) {
+  .calculator-box {
+    width: 100%;
+  }
+  .result-box {
+    width: 90%; /* Wider on small screens */
+    /* Remove transform translate for simpler positioning, or keep centered */
+    transform: translate(-50%, -50%);
+  }
+  .reload-btn {
+      width: 50%;
+  }
+}
